@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Logs
+*.log
+*.full.log
+oppi-output/
+out/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
