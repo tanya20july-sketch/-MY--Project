@@ -16,8 +16,12 @@ import shutil
 def handle_remove_readonly(func, path, exc_info):
     import os
     import stat
-    os.chmod(path, stat.S_IWRITE)
-    func(path)
+
+    try:
+        os.chmod(path, stat.S_IWRITE)
+        func(path)
+    except FileNotFoundError:
+        pass
 import threading
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
